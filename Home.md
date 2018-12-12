@@ -70,15 +70,29 @@ kibana_plugin_metrics 1
 kibana_plugin_reporting 1
 ```
 
-### Todo
+#### OS Load Metrics
 
-The `kibana_os_*` metrics 
+The average calculated load of the system. The 3 represent average loads calculated for 1 minute, 5 minutes and 15 minutes intervals and are exported by Kibana itself.
+
+```
+kibana_os_load1 2.2490234375
+kibana_os_load5 2.22802734375
+kibana_os_load15 2.90576171875
+```
+
+#### Concurrent Connections 
+
+The number of concurrent connections made to the Kibana instance.
+
+```
+kibana_concurrent_connections 5
+```
+
+#### Response Times
+
+The response time average in milliseconds and the max recorded. For experience, this seems to reset often.
 
 ```
 kibana_response_average 0
 kibana_response_max 0
-kibana_concurrent_connections 5
-kibana_os_load1 2.2490234375
-kibana_os_load5 2.22802734375
-kibana_os_load15 2.90576171875
 ```
